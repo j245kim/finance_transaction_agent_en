@@ -10,13 +10,11 @@ https://github.com/privatepeople **Back-end**
 https://github.com/Pseudo-Kamita **Front-end**
 
 # Notice
+This repository has been translated into English from the original Korean project. While the demo visuals and screenshots still display Korean text, they should be easy to follow.
+
 For security reasons, `form.py`, `.env` files, and vector DB files have not been uploaded to GitHub.
 
 The code in this repository is for **reference purposes only**. If you wish to use it in production, please contact STFO or any of the creators mentioned above.
-
-# Short video sample 
-
-https://github.com/user-attachments/assets/c48a6210-9f0e-4fb8-9d4a-3110463681dc
 
 # How to Use STFO Financial Advisor
 
@@ -320,6 +318,12 @@ We apply strict **security standards** to keep user information safe.
 If you are curious about how STFO **handles conversation data**, please 👉 check the Terms of Service!
 
 > ### **Want to see an example of how to use Financial Advisor effectively?**
+
+**Short video sample**
+
+https://github.com/user-attachments/assets/076ecc00-b21f-44a0-811f-2604e1a1506d
+
+
 
 - **STFO User Usage Example**
     
